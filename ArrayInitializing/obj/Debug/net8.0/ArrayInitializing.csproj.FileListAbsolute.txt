@@ -1,0 +1,15 @@
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\bin\Debug\net8.0\ArrayInitializing.exe
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\bin\Debug\net8.0\ArrayInitializing.deps.json
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\bin\Debug\net8.0\ArrayInitializing.runtimeconfig.json
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\bin\Debug\net8.0\ArrayInitializing.dll
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\bin\Debug\net8.0\ArrayInitializing.pdb
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.AssemblyInfoInputs.cache
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.AssemblyInfo.cs
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.csproj.CoreCompileInputs.cache
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.sourcelink.json
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.dll
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\refint\ArrayInitializing.dll
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.pdb
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ArrayInitializing.genruntimeconfig.cache
+C:\Users\mkbab\Downloads\İş masası\Models\ArrayInitializing\ArrayInitializing\obj\Debug\net8.0\ref\ArrayInitializing.dll
